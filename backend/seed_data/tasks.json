@@ -1,0 +1,1200 @@
+{
+  "tasks": [
+    {
+      "title": "Найти дубликаты",
+      "description": "Реализуйте функцию `find_duplicates(nums)`, которая возвращает все значения, встречающиеся в списке больше одного раза. Каждый дубликат должен попасть в результат только один раз. Если повторов нет, верните пустой список.",
+      "difficulty": "Easy",
+      "starterCode": "def find_duplicates(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "390dcb50-c5b6-45b9-b0d7-583d8e585dd2",
+      "topicTitle": "Переменные и типы",
+      "examples": [
+        {
+          "id": "ca7a5d1e-cf2d-424d-b07a-250e73d7a810",
+          "input": "nums = [1, 2, 2, 3, 3]",
+          "output": "[2, 3]",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "51981dd9-b523-4a99-b188-478464cf2d0e",
+          "input": "nums = [1, 2, 3]",
+          "output": "[]",
+          "hidden": true,
+          "sortOrder": 1
+        },
+        {
+          "id": "60268cda-e8b6-4b81-b3ee-8c1dc6770a50",
+          "input": "nums = [5, 5, 5, 5]",
+          "output": "[5]",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "bc42e227-df25-4814-aeb1-7f55098babe6",
+          "input": "nums = []",
+          "output": "[]",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [4, 4, 2, 2, 1]",
+          "output": "[4, 2]",
+          "hidden": false,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [1, 1, 1, 2, 3, 3]",
+          "output": "[1, 3]",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [-1, -1, 0, 1, 1]",
+          "output": "[-1, 1]",
+          "hidden": false,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "0c3ea238-af95-431f-aded-e3b1ae926cb8",
+        "code": "from collections import Counter\n\n\ndef find_duplicates(nums):\n    counts = Counter(nums)\n    duplicates = [number for number, count in counts.items() if count > 1]\n    return duplicates",
+        "author": "Система",
+        "description": "Используются понятные имена переменных (`counts`, `duplicates`, `number`, `count`), импорты вынесены на уровень модуля, соблюдены отступы в 4 пробела и разделение логических шагов на отдельные строки, что соответствует рекомендациям PEP8."
+      }
+    },
+    {
+      "title": "Определить знак числа",
+      "description": "Реализуйте функцию `number_sign(n)`. Она должна вернуть строку `positive`, если число больше нуля, `negative`, если меньше нуля, и `zero`, если число равно нулю.",
+      "difficulty": "Medium",
+      "starterCode": "def number_sign(n):\n    # Ваш код здесь\n    pass",
+      "topicId": "1a0a67ac-cf79-4619-8030-b190c617f96b",
+      "topicTitle": "Условные операторы",
+      "examples": [
+        {
+          "id": "f7e6f819-f3c0-4fc2-9591-50c11eb60f3f",
+          "input": "n = 7",
+          "output": "positive",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "d65b0215-d286-4792-aaeb-18f50ce5c37d",
+          "input": "n = -2",
+          "output": "negative",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "41ae871c-6ab3-4be5-82b0-d7c68b27dbe2",
+          "input": "n = 0",
+          "output": "zero",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "id": "1199a7b9-10c8-4614-bc7c-e59efb1fc4c7",
+          "input": "n = 1",
+          "output": "positive",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "d978195f-0113-4ddd-95b3-456a7f62e489",
+          "input": "n = -100",
+          "output": "negative",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "n = 42",
+          "output": "positive",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "n = -1",
+          "output": "negative",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "39bef13b-4e6f-47e1-bed9-7f61f36074e3",
+        "code": "def number_sign(n):\n    if n > 0:\n        return \"positive\"\n    if n < 0:\n        return \"negative\"\n    return \"zero\"",
+        "author": "Система",
+        "description": "Код лаконичен и соответствует PEP8, функция названа в `snake_case`, используются простые условные ветки без лишней вложенности, строки возвращаются явно, отступы стандартные (4 пробела), структура легко читается сверху вниз."
+      }
+    },
+    {
+      "title": "Подсчёт гласных",
+      "description": "Реализуйте функцию `count_vowels(text)`, которая считает количество гласных в строке. Учитывайте как строчные, так и заглавные буквы. Считаем гласными символы `a`, `e`, `i`, `o`, `u`.",
+      "difficulty": "Medium",
+      "starterCode": "def count_vowels(text):\n    # Ваш код здесь\n    pass",
+      "topicId": "5301c8ba-edbf-40a6-889f-a5fdbf4207e9",
+      "topicTitle": "Циклы",
+      "examples": [
+        {
+          "id": "2cefecc3-2b16-4565-b51b-78ec45d144eb",
+          "input": "text = 'python'",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "381a5908-7472-4259-8333-0be6f6fb9687",
+          "input": "text = 'education'",
+          "output": "5",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "f7d07e39-7f50-411e-9dbe-2bd5a9c32468",
+          "input": "text = ''",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "85796f0a-ce18-4996-b6b0-e0e83c3e520b",
+          "input": "text = 'AEIOU'",
+          "output": "5",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "text = 'hello world'",
+          "output": "3",
+          "hidden": false,
+          "sortOrder": 4
+        },
+        {
+          "input": "text = 'sky'",
+          "output": "0",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "text = 'Queue'",
+          "output": "4",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "e263ee57-81e4-4c26-ad6c-2c1158a79f2d",
+        "code": "def count_vowels(text):\n    vowels = \"aeiou\"\n    normalized_text = text.lower()\n\n    vowel_count = 0\n    for character in normalized_text:\n        if character in vowels:\n            vowel_count += 1\n\n    return vowel_count",
+        "author": "Система",
+        "description": "Осмысленные имена (`normalized_text`, `vowel_count`, `character`), `snake_case` для функции и переменных, аккуратные отступы, пустые строки между логическими блоками и простая последовательная структура цикла соответствуют стилю PEP8."
+      }
+    },
+    {
+      "title": "Проверка совершеннолетия",
+      "description": "Реализуйте функцию `is_adult(age)`. Функция должна вернуть `True`, если возраст не меньше 18, и `False` в остальных случаях.",
+      "difficulty": "Easy",
+      "starterCode": "def is_adult(age):\n    # Ваш код здесь\n    pass",
+      "topicId": "1a0a67ac-cf79-4619-8030-b190c617f96b",
+      "topicTitle": "Условные операторы",
+      "examples": [
+        {
+          "id": "29909b75-f2da-4b37-8c8a-813fdc4d7484",
+          "input": "age = 18",
+          "output": "True",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "c0e000ac-26e4-4de9-a4c3-3555ced36138",
+          "input": "age = 16",
+          "output": "False",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "b934c16b-ee2c-4d75-87a7-9f9eeec22852",
+          "input": "age = 0",
+          "output": "False",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "464a224e-3a5c-460c-8c81-e7695a653e33",
+          "input": "age = 42",
+          "output": "True",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "age = 17",
+          "output": "False",
+          "hidden": false,
+          "sortOrder": 4
+        },
+        {
+          "input": "age = 21",
+          "output": "True",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "age = 100",
+          "output": "True",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "6262e08a-ecbc-42e2-add2-660252831915",
+        "code": "def is_adult(age):\n    return age >= 18",
+        "author": "Система",
+        "description": "Функция реализована максимально просто и читаемо: короткое выражение без лишних `if/else`, корректное именование в `snake_case`, единый стиль отступов и отсутствие избыточных конструкций, что соответствует рекомендациям PEP8 по ясности."
+      }
+    },
+    {
+      "title": "Сортировка пузырьком",
+      "description": "Реализуйте функцию `bubble_sort(nums)`, которая сортирует список целых чисел по возрастанию методом пузырька. Верните новый отсортированный список. Входной список желательно не изменять.",
+      "difficulty": "Hard",
+      "starterCode": "def bubble_sort(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "390dcb50-c5b6-45b9-b0d7-583d8e585dd2",
+      "topicTitle": "Переменные и типы",
+      "examples": [
+        {
+          "id": "c9368788-923c-42c3-9d94-6b7f56b2c8ee",
+          "input": "nums = [5, 3, 1, 4, 2]",
+          "output": "[1, 2, 3, 4, 5]",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "22c3a555-d707-4ac6-8aa0-2a2ada223abc",
+          "input": "nums = []",
+          "output": "[]",
+          "hidden": true,
+          "sortOrder": 1
+        },
+        {
+          "id": "2d820087-8ff9-4e0d-a75d-2ded29bbda7c",
+          "input": "nums = [1]",
+          "output": "[1]",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "e653881e-b690-4458-8654-663301b7453b",
+          "input": "nums = [3, 3, 1, 1, 2]",
+          "output": "[1, 1, 2, 3, 3]",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "10ab0f04-714b-41e8-b025-c82e288fdd5d",
+          "input": "nums = [10, -5, 0, 3, -1]",
+          "output": "[-5, -1, 0, 3, 10]",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [2, 1]",
+          "output": "[1, 2]",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [1, 2, 3]",
+          "output": "[1, 2, 3]",
+          "hidden": false,
+          "sortOrder": 6
+        },
+        {
+          "input": "nums = [9, 7, 8, 6]",
+          "output": "[6, 7, 8, 9]",
+          "hidden": false,
+          "sortOrder": 7
+        }
+      ],
+      "solution": {
+        "id": "5611078b-c193-4c38-8b8f-6c1ebf526946",
+        "code": "def bubble_sort(nums):\n    sorted_nums = nums[:]\n    length = len(sorted_nums)\n\n    for pass_index in range(length):\n        swapped = False\n\n        for item_index in range(0, length - pass_index - 1):\n            if sorted_nums[item_index] > sorted_nums[item_index + 1]:\n                sorted_nums[item_index], sorted_nums[item_index + 1] = (\n                    sorted_nums[item_index + 1],\n                    sorted_nums[item_index],\n                )\n                swapped = True\n\n        if not swapped:\n            break\n\n    return sorted_nums",
+        "author": "Система",
+        "description": "Понятные имена (`pass_index`, `item_index`, `sorted_nums`, `swapped`), копирование входного списка без побочных эффектов, корректные отступы и перенос длинной строки обмена элементов в скобках делают решение читаемым и соответствующим PEP8."
+      }
+    },
+    {
+      "title": "Сумма от 1 до n",
+      "description": "Реализуйте функцию `sum_to_n(n)`, которая возвращает сумму всех целых чисел от 1 до `n` включительно. Если `n = 0`, результат должен быть 0.",
+      "difficulty": "Easy",
+      "starterCode": "def sum_to_n(n):\n    # Ваш код здесь\n    pass",
+      "topicId": "5301c8ba-edbf-40a6-889f-a5fdbf4207e9",
+      "topicTitle": "Циклы",
+      "examples": [
+        {
+          "id": "7f2c0e2e-3cae-4d37-a12f-dc5678a223c2",
+          "input": "n = 5",
+          "output": "15",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "8ed7c130-a1e8-4372-b021-e7166c093e16",
+          "input": "n = 1",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "c6a097c1-ec1c-40e9-a353-daa4a1d99b3c",
+          "input": "n = 0",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "384b0626-87a9-4ae4-874a-f2820faa03d9",
+          "input": "n = 10",
+          "output": "55",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "n = 3",
+          "output": "6",
+          "hidden": false,
+          "sortOrder": 4
+        },
+        {
+          "input": "n = 7",
+          "output": "28",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "n = 2",
+          "output": "3",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "5b00c214-0bcf-42be-941c-4e3d4d594abc",
+        "code": "def sum_to_n(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total",
+        "author": "Система",
+        "description": "Функция и переменные названы в `snake_case`, читаемая пошаговая логика через аккуратный цикл `for`, отступы по 4 пробела и простая структура без лишних условий делают решение понятным и соответствующим PEP8."
+      }
+    },
+    {
+      "title": "Сумма элементов",
+      "description": "Реализуйте функцию `sum_elements(nums)`, которая принимает список целых чисел и возвращает их сумму. Если список пустой, верните 0.\n\nНичего считывать с клавиатуры не нужно, функция только возвращает значение.",
+      "difficulty": "Easy",
+      "starterCode": "def sum_elements(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "390dcb50-c5b6-45b9-b0d7-583d8e585dd2",
+      "topicTitle": "Переменные и типы",
+      "examples": [
+        {
+          "id": "a7df185b-2a15-4f79-b00e-a710560a8aac",
+          "input": "nums = [1, 2, 3]",
+          "output": "6",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "7a20f757-2c7a-4e29-828d-e249c12573dd",
+          "input": "nums = [-1, 5, 0]",
+          "output": "4",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "8a75e2b8-f591-4ccf-a56a-66fbd2392cac",
+          "input": "nums = []",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "b6907bc7-25a4-4824-aa79-6961b21930bf",
+          "input": "nums = [100]",
+          "output": "100",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "16bae82c-d626-49de-a9d4-dccc7d3fbc98",
+          "input": "nums = [-10, -20, -30]",
+          "output": "-60",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [10, 20, 30]",
+          "output": "60",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [-5, 5, -5, 5]",
+          "output": "0",
+          "hidden": false,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "62cc3958-6258-4c20-a71d-c065afb85ec5",
+        "code": "def sum_elements(nums):\n    return sum(nums)",
+        "author": "Система",
+        "description": "Решение лаконичное и PEP8-совместимое: корректное имя функции в `snake_case`, отсутствие лишнего кода, использование стандартной функции `sum` повышает читаемость и снижает вероятность ошибок."
+      }
+    },
+    {
+      "title": "Факториал числа",
+      "description": "Реализуйте функцию `factorial(n)`, которая вычисляет факториал числа `n`. Считайте, что `n` — неотрицательное целое. Для `n = 0` функция должна вернуть 1.",
+      "difficulty": "Medium",
+      "starterCode": "def factorial(n):\n    # Ваш код здесь\n    pass",
+      "topicId": "390dcb50-c5b6-45b9-b0d7-583d8e585dd2",
+      "topicTitle": "Переменные и типы",
+      "examples": [
+        {
+          "id": "e4c92c2c-5452-47b6-9604-412e8dfeaca8",
+          "input": "n = 5",
+          "output": "120",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "d150ca83-6d1c-4d95-816d-05da591c6ed7",
+          "input": "n = 0",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "a9e852b0-08b2-4b8d-b5a4-27135d3fdee4",
+          "input": "n = 1",
+          "output": "1",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "516df86b-90f3-4568-aa9a-7de92ee1618e",
+          "input": "n = 10",
+          "output": "3628800",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "f4df6429-4fca-4fc5-b2c0-c146903c2cee",
+          "input": "n = 3",
+          "output": "6",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "n = 2",
+          "output": "2",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "n = 6",
+          "output": "720",
+          "hidden": false,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "efaf89b9-d132-41d4-8f8e-10a8f48e974b",
+        "code": "def factorial(n):\n    result = 1\n\n    for number in range(2, n + 1):\n        result *= number\n\n    return result",
+        "author": "Система",
+        "description": "Осмысленные имена (`result`, `number`), единый стиль отступов, разделение блоков пустыми строками и линейная структура без избыточной вложенности делают решение читаемым и соответствующим PEP8."
+      }
+    },
+    {
+      "title": "Числа Фибоначчи",
+      "description": "Реализуйте функцию `fibonacci(n)`, которая возвращает `n`-е число Фибоначчи. Используйте стандартную нумерацию: `fibonacci(0) = 0`, `fibonacci(1) = 1`.",
+      "difficulty": "Medium",
+      "starterCode": "def fibonacci(n):\n    # Ваш код здесь\n    pass",
+      "topicId": "390dcb50-c5b6-45b9-b0d7-583d8e585dd2",
+      "topicTitle": "Переменные и типы",
+      "examples": [
+        {
+          "id": "e08f94db-65bb-4989-857d-ee78c7fe88ba",
+          "input": "n = 6",
+          "output": "8",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "id": "ee2ac095-516e-4998-be2e-61d25e7730d4",
+          "input": "n = 1",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "id": "6a21f7c9-8e3f-408c-8714-4061b2e373fc",
+          "input": "n = 0",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 2
+        },
+        {
+          "id": "fd3dbd42-5473-4ee2-87a7-ee2c6de46521",
+          "input": "n = 2",
+          "output": "1",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "id": "55e8b482-b90d-4e76-891b-cec0cb9c4674",
+          "input": "n = 10",
+          "output": "55",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "n = 3",
+          "output": "2",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "n = 7",
+          "output": "13",
+          "hidden": false,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "id": "cf84f77d-90e9-496a-87b5-305303411d6e",
+        "code": "def fibonacci(n):\n    if n == 0:\n        return 0\n\n    previous_value = 0\n    current_value = 1\n\n    for _ in range(1, n):\n        previous_value, current_value = current_value, previous_value + current_value\n\n    return current_value",
+        "author": "Система",
+        "description": "Переменные названы понятно (`previous_value`, `current_value`), используется `snake_case`, ранний выход для базового случая повышает ясность, а отступы и пустые строки поддерживают читаемую структуру в духе PEP8."
+      }
+    },
+    {
+      "title": "Категория возраста",
+      "description": "Реализуйте функцию `age_group(age)`, которая возвращает одну из строк: `child` для возраста до 13, `teen` для возраста от 13 до 17 включительно и `adult` для возраста 18 и старше.",
+      "difficulty": "Easy",
+      "starterCode": "def age_group(age):\n    # Ваш код здесь\n    pass",
+      "topicId": "1a0a67ac-cf79-4619-8030-b190c617f96b",
+      "topicTitle": "Условные операторы",
+      "examples": [
+        {
+          "input": "age = 10",
+          "output": "child",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "age = 15",
+          "output": "teen",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "age = 21",
+          "output": "adult",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "age = 13",
+          "output": "teen",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "age = 17",
+          "output": "teen",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "age = 18",
+          "output": "adult",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "age = 0",
+          "output": "child",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def age_group(age):\n    if age < 13:\n        return \"child\"\n    if age < 18:\n        return \"teen\"\n    return \"adult\"",
+        "author": "Система",
+        "description": "Логика разделена на короткие и ясные условия, функция и переменные названы в `snake_case`, возвращаемые значения заданы явно, а форматирование с отступами в 4 пробела соответствует рекомендациям PEP8."
+      }
+    },
+    {
+      "title": "Проверка високосного года",
+      "description": "Реализуйте функцию `is_leap_year(year)`, которая возвращает `True`, если год високосный, и `False` в остальных случаях. Год високосный, если делится на 400 или делится на 4, но не делится на 100.",
+      "difficulty": "Medium",
+      "starterCode": "def is_leap_year(year):\n    # Ваш код здесь\n    pass",
+      "topicId": "1a0a67ac-cf79-4619-8030-b190c617f96b",
+      "topicTitle": "Условные операторы",
+      "examples": [
+        {
+          "input": "year = 2000",
+          "output": "True",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "year = 1900",
+          "output": "False",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "year = 2024",
+          "output": "True",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "year = 2023",
+          "output": "False",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "year = 2400",
+          "output": "True",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "year = 2100",
+          "output": "False",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "year = 1996",
+          "output": "True",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def is_leap_year(year):\n    if year % 400 == 0:\n        return True\n    if year % 100 == 0:\n        return False\n    return year % 4 == 0",
+        "author": "Система",
+        "description": "Условия расположены по приоритету, что делает поведение функции предсказуемым, имена выражают смысл проверки, а компактная структура и единые отступы поддерживают стиль PEP8."
+      }
+    },
+    {
+      "title": "Максимум из трёх чисел",
+      "description": "Реализуйте функцию `max_of_three(a, b, c)`, которая возвращает наибольшее из трёх чисел без использования функции `max`.",
+      "difficulty": "Medium",
+      "starterCode": "def max_of_three(a, b, c):\n    # Ваш код здесь\n    pass",
+      "topicId": "1a0a67ac-cf79-4619-8030-b190c617f96b",
+      "topicTitle": "Условные операторы",
+      "examples": [
+        {
+          "input": "a = 3, b = 7, c = 5",
+          "output": "7",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "a = -1, b = -5, c = -3",
+          "output": "-1",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "a = 10, b = 10, c = 2",
+          "output": "10",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "a = 0, b = 0, c = 0",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "a = 4, b = 9, c = 9",
+          "output": "9",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "a = 12, b = 1, c = 11",
+          "output": "12",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "a = -8, b = -2, c = -2",
+          "output": "-2",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def max_of_three(a, b, c):\n    current_max = a\n\n    if b > current_max:\n        current_max = b\n    if c > current_max:\n        current_max = c\n\n    return current_max",
+        "author": "Система",
+        "description": "Решение проходит значения последовательно и использует говорящее имя `current_max`, что упрощает чтение; переносы строк и отступы выдержаны единообразно по правилам PEP8."
+      }
+    },
+    {
+      "title": "Подсчёт чётных чисел",
+      "description": "Реализуйте функцию `count_even(nums)`, которая возвращает количество чётных чисел в списке `nums`.",
+      "difficulty": "Easy",
+      "starterCode": "def count_even(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "5301c8ba-edbf-40a6-889f-a5fdbf4207e9",
+      "topicTitle": "Циклы",
+      "examples": [
+        {
+          "input": "nums = [1, 2, 3, 4]",
+          "output": "2",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "nums = [2, 4, 6]",
+          "output": "3",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "nums = [1, 3, 5]",
+          "output": "0",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "nums = []",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [0, -2, -3, 7]",
+          "output": "2",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [10]",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [9]",
+          "output": "0",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def count_even(nums):\n    even_count = 0\n\n    for value in nums:\n        if value % 2 == 0:\n            even_count += 1\n\n    return even_count",
+        "author": "Система",
+        "description": "Цикл построен линейно и без лишней вложенности, имена `value` и `even_count` отражают назначение переменных, а разделение логических шагов и корректные отступы сохраняют стиль PEP8."
+      }
+    },
+    {
+      "title": "Разворот строки циклом",
+      "description": "Реализуйте функцию `reverse_text(text)`, которая возвращает строку в обратном порядке, используя цикл.",
+      "difficulty": "Medium",
+      "starterCode": "def reverse_text(text):\n    # Ваш код здесь\n    pass",
+      "topicId": "5301c8ba-edbf-40a6-889f-a5fdbf4207e9",
+      "topicTitle": "Циклы",
+      "examples": [
+        {
+          "input": "text = 'python'",
+          "output": "nohtyp",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "text = 'ab'",
+          "output": "ba",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "text = ''",
+          "output": "",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "text = 'a'",
+          "output": "a",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "text = 'level'",
+          "output": "level",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "text = '12345'",
+          "output": "54321",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "text = 'Code!'",
+          "output": "!edoC",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def reverse_text(text):\n    reversed_text = \"\"\n\n    for character in text:\n        reversed_text = character + reversed_text\n\n    return reversed_text",
+        "author": "Система",
+        "description": "Решение опирается на простой цикл и понятные названия `character` и `reversed_text`, а лаконичная структура функции, стандартные отступы и аккуратные переносы соответствуют правилам PEP8."
+      }
+    },
+    {
+      "title": "Первая степень двойки не меньше n",
+      "description": "Реализуйте функцию `next_power_of_two(n)`, которая возвращает минимальную степень двойки, не меньшую `n`. Считайте, что `n` — положительное целое число.",
+      "difficulty": "Medium",
+      "starterCode": "def next_power_of_two(n):\n    # Ваш код здесь\n    pass",
+      "topicId": "5301c8ba-edbf-40a6-889f-a5fdbf4207e9",
+      "topicTitle": "Циклы",
+      "examples": [
+        {
+          "input": "n = 1",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "n = 5",
+          "output": "8",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "n = 16",
+          "output": "16",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "n = 17",
+          "output": "32",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "n = 2",
+          "output": "2",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "n = 31",
+          "output": "32",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "n = 64",
+          "output": "64",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def next_power_of_two(n):\n    power = 1\n\n    while power < n:\n        power *= 2\n\n    return power",
+        "author": "Система",
+        "description": "Алгоритм выражен коротким циклом `while`, имя `power` явно показывает смысл переменной, а единый стиль записи выражений и отступов делает код аккуратным в рамках PEP8."
+      }
+    },
+    {
+      "title": "Второй максимум списка",
+      "description": "Реализуйте функцию `second_max(nums)`, которая возвращает второй по величине уникальный элемент списка. Если такого элемента нет, верните `None`.",
+      "difficulty": "Hard",
+      "starterCode": "def second_max(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "bde258fd-d9be-4bcf-9ce9-8de2024c90a7",
+      "topicTitle": "Списки (Lists)",
+      "examples": [
+        {
+          "input": "nums = [1, 5, 3, 5, 2]",
+          "output": "3",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "nums = [10, 9]",
+          "output": "9",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "nums = [7, 7, 7]",
+          "output": "None",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "nums = []",
+          "output": "None",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [4]",
+          "output": "None",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [-1, -5, -3]",
+          "output": "-3",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [100, 50, 100, 49]",
+          "output": "50",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def second_max(nums):\n    unique_values = sorted(set(nums), reverse=True)\n    if len(unique_values) < 2:\n        return None\n    return unique_values[1]",
+        "author": "Система",
+        "description": "Используется последовательная обработка через `set` и `sorted`, имя `unique_values` поясняет назначение структуры, а компактные условия и стандартные отступы поддерживают читаемость по PEP8."
+      }
+    },
+    {
+      "title": "Сдвиг списка вправо на один",
+      "description": "Реализуйте функцию `rotate_right_once(nums)`, которая возвращает новый список, сдвинутый вправо на один элемент. Для пустого списка верните пустой список.",
+      "difficulty": "Easy",
+      "starterCode": "def rotate_right_once(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "bde258fd-d9be-4bcf-9ce9-8de2024c90a7",
+      "topicTitle": "Списки (Lists)",
+      "examples": [
+        {
+          "input": "nums = [1, 2, 3]",
+          "output": "[3, 1, 2]",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "nums = [5]",
+          "output": "[5]",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "nums = []",
+          "output": "[]",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "nums = [9, 8]",
+          "output": "[8, 9]",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [0, 0, 1]",
+          "output": "[1, 0, 0]",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [4, 3, 2, 1]",
+          "output": "[1, 4, 3, 2]",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [-1, -2, -3]",
+          "output": "[-3, -1, -2]",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def rotate_right_once(nums):\n    if not nums:\n        return []\n    return [nums[-1]] + nums[:-1]",
+        "author": "Система",
+        "description": "Решение учитывает граничный случай пустого списка и использует срезы для наглядного преобразования; короткая структура функции и стиль именования соответствуют PEP8."
+      }
+    },
+    {
+      "title": "Удалить отрицательные значения",
+      "description": "Реализуйте функцию `remove_negative(nums)`, которая возвращает новый список только с неотрицательными числами из `nums`.",
+      "difficulty": "Easy",
+      "starterCode": "def remove_negative(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "bde258fd-d9be-4bcf-9ce9-8de2024c90a7",
+      "topicTitle": "Списки (Lists)",
+      "examples": [
+        {
+          "input": "nums = [1, -2, 3, -4]",
+          "output": "[1, 3]",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "nums = [-1, -2, -3]",
+          "output": "[]",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "nums = [0, 2, 4]",
+          "output": "[0, 2, 4]",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "nums = []",
+          "output": "[]",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [5, -1, 0, -7, 9]",
+          "output": "[5, 0, 9]",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [-10, 10]",
+          "output": "[10]",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [3]",
+          "output": "[3]",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def remove_negative(nums):\n    filtered_nums = []\n\n    for value in nums:\n        if value >= 0:\n            filtered_nums.append(value)\n\n    return filtered_nums",
+        "author": "Система",
+        "description": "Код строит новый список без изменения исходного, имена `filtered_nums` и `value` отражают смысл действий, а четкая структура цикла и отступов поддерживает аккуратный стиль PEP8."
+      }
+    },
+    {
+      "title": "Количество уникальных элементов",
+      "description": "Реализуйте функцию `unique_count(nums)`, которая возвращает количество уникальных значений в списке `nums`.",
+      "difficulty": "Medium",
+      "starterCode": "def unique_count(nums):\n    # Ваш код здесь\n    pass",
+      "topicId": "bde258fd-d9be-4bcf-9ce9-8de2024c90a7",
+      "topicTitle": "Списки (Lists)",
+      "examples": [
+        {
+          "input": "nums = [1, 1, 2, 3, 3]",
+          "output": "3",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "nums = []",
+          "output": "0",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "nums = [5, 5, 5]",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "nums = [1, 2, 3, 4]",
+          "output": "4",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "nums = [-1, -1, 0, 1]",
+          "output": "3",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "nums = [9]",
+          "output": "1",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "nums = [2, 2, 2, 2, 3, 3]",
+          "output": "2",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def unique_count(nums):\n    return len(set(nums))",
+        "author": "Система",
+        "description": "Использование `set` делает намерение функции прозрачным и сохраняет краткость, имя функции выдержано в `snake_case`, а компактная запись и форматирование соответствуют правилам PEP8."
+      }
+    },
+    {
+      "title": "Объединить списки без повторов",
+      "description": "Реализуйте функцию `merge_unique(first, second)`, которая объединяет два списка и возвращает новый список без повторяющихся значений, сохраняя порядок первого появления элемента.",
+      "difficulty": "Hard",
+      "starterCode": "def merge_unique(first, second):\n    # Ваш код здесь\n    pass",
+      "topicId": "bde258fd-d9be-4bcf-9ce9-8de2024c90a7",
+      "topicTitle": "Списки (Lists)",
+      "examples": [
+        {
+          "input": "first = [1, 2, 2], second = [2, 3, 4]",
+          "output": "[1, 2, 3, 4]",
+          "hidden": false,
+          "sortOrder": 0
+        },
+        {
+          "input": "first = [], second = [1, 1, 2]",
+          "output": "[1, 2]",
+          "hidden": false,
+          "sortOrder": 1
+        },
+        {
+          "input": "first = [5, 6], second = []",
+          "output": "[5, 6]",
+          "hidden": false,
+          "sortOrder": 2
+        },
+        {
+          "input": "first = [], second = []",
+          "output": "[]",
+          "hidden": true,
+          "sortOrder": 3
+        },
+        {
+          "input": "first = [3, 1], second = [1, 3, 2]",
+          "output": "[3, 1, 2]",
+          "hidden": true,
+          "sortOrder": 4
+        },
+        {
+          "input": "first = [0, 0], second = [0]",
+          "output": "[0]",
+          "hidden": false,
+          "sortOrder": 5
+        },
+        {
+          "input": "first = [-1, 2], second = [2, -1, 3]",
+          "output": "[-1, 2, 3]",
+          "hidden": true,
+          "sortOrder": 6
+        }
+      ],
+      "solution": {
+        "code": "def merge_unique(first, second):\n    merged = []\n    seen = set()\n\n    for value in first + second:\n        if value not in seen:\n            seen.add(value)\n            merged.append(value)\n\n    return merged",
+        "author": "Система",
+        "description": "Функция разделяет ответственность между `seen` и `merged`, что делает алгоритм прозрачным; нейтральные имена переменных, ровные отступы и простой поток выполнения соответствуют принципам PEP8."
+      }
+    }
+  ]
+}
